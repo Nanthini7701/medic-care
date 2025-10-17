@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Testimonials</title>
+    <link rel="stylesheet" href="CSS/contact.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="navbar-nav">
+           
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-item active">Home</a></li>
+                <li><a href="About.html" class="nav-item">About</a></li>
+                <li><a href="Time.html" class="nav-item">Timeline</a></li>
+                <li> <div class="brand-logo">
+                <a href="index.html" class="logo-link">
+                    <h2 class="logo-title">Medic Care</h2>
+                    <span class="logo-subtitle">Health Specialist</span>
+                </a>
+            </div></li>
+                <li><a href="Test.html" class="nav-item">Testimonials</a></li>
+                <li><a href="Booking.html" class="nav-item">Booking</a></li>
+                <li><a href="Contact.html" class="nav-item">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+ 
+    <section class="contact-hero">
+        <h1 class="contact-page-title">Contact Us</h1>
+        <p class="contact-page-subtitle">We're here to help you with any questions.</p>
+    </section>
+
+    <section class="contact-details-section">
+        <div class="contact-layout-container">
+            
+            <div class="contact-info-column">
+                <h3 class="info-header">Get in Touch</h3>
+
+                <div class="contact-info-block">
+                    <i class="fas fa-map-marker-alt contact-icon"></i>
+                    <p>123 Medical Avenue, Specialist City, 90210</p>
+                </div>
+                
+                <div class="contact-info-block">
+                    <i class="fas fa-phone-alt contact-icon"></i>
+                    <p><a href="tel:1234567890">+1 123-456-7890</a> (24/7 Support)</p>
+                </div>
+                
+                <div class="contact-info-block">
+                    <i class="fas fa-envelope contact-icon"></i>
+                    <p><a href="mailto:info@mediccare.com">info@mediccare.com</a></p>
+                </div>
+
+                <div class="map-placeholder">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.250495805566!2d144.96316291530935!3d-37.816279979751735!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad642b58872e413%3A0x6b87648347f711e7!2sFederation%20Square!5e0!3m2!1sen!2sid!4v1633590462000!5m2!1sen!2sid" 
+                        width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+
+            <div class="contact-form-column">
+                <h3 class="form-header">Send Us a Message</h3>
+
+                <form action="#" method="POST" class="main-contact-form">
+                    
+                    <div class="form-grid-row">
+                        <input type="text" id="contact_name" name="name" placeholder="Your Name" required>
+                        <input type="email" id="contact_email" name="email" placeholder="Your Email" required>
+                    </div>
+
+                    <div class="form-group-full">
+                        <input type="text" id="contact_subject" name="subject" placeholder="Subject" required>
+                    </div>
+                    
+                    <div class="form-group-full">
+                        <textarea id="contact_message" name="message" placeholder="Your Message" rows="6" required></textarea>
+                    </div>
+
+                    <div class="form-group-full form-submit-area">
+                        <button type="submit" class="contact-submit-btn" onclick="window.location.href='index.html'">SEND MESSAGE</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+<footer class="site-footer-section">
+    <div class="footer-content-container">
+
+        <div class="footer-column footer-hours">
+            <h4 class="footer-heading">Opening Hours</h4>
+            <div class="hour-block">
+                <span class="day-range">Sunday:</span>
+                <span class="time-range closed">Closed</span>
+            </div>
+            <div class="hour-block">
+                <span class="day-range">Monday, Tuesday - Friday</span>
+                <span class="time-range">8:00 AM - 3:30 PM</span>
+            </div>
+            <div class="hour-block">
+                <span class="day-range">Saturday</span>
+                <span class="time-range">10:30 AM - 5:30 PM</span>
+            </div>
+        </div>
+
+        <div class="footer-column footer-clinic-info">
+            <h4 class="footer-heading">Our Clinic</h4>
+            <p class="clinic-contact-item">hello@company.co</p>
+            <p class="clinic-contact-item">123 Digital Art Street, San Diego, CA 92123</p>
+        </div>
+
+        <div class="footer-column footer-socials-copy">
+            <h4 class="footer-heading">Socials</h4>
+            <div class="social-links-container">
+                <a href="#" class="social-icon-link"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-icon-link"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-icon-link"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-icon-link"><i class="fab fa-youtube"></i></a>
+            </div>
+
+            <div class="copyright-details">
+                <p class="copyright-text">Copyright &copy; Medic Care 2021</p>
+                <p class="design-credit">Design: TemplateMo</p>
+            </div>
+        </div>
+
+    </div>
+</footer>
+</body>
+</html>

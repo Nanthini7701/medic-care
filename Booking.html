@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointment Booking Form</title>
+    <link rel="stylesheet" href="CSS/booking.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="navbar-nav">
+           
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-item active">Home</a></li>
+                <li><a href="About.html" class="nav-item">About</a></li>
+                <li><a href="Time.html" class="nav-item">Timeline</a></li>
+                <li> <div class="brand-logo">
+                <a href="index.html" class="logo-link">
+                    <h2 class="logo-title">Medic Care</h2>
+                    <span class="logo-subtitle">Health Specialist</span>
+                </a>
+            </div></li>
+                <li><a href="Test.html" class="nav-item">Testimonials</a></li>
+                <li><a href="Booking.html" class="nav-item">Booking</a></li>
+                <li><a href="Contact.html" class="nav-item">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="appointment-container">
+        <h1 class="appointment-header">Book an appointment</h1>
+        
+        <form class="booking-form" action="#" method="POST">
+            
+            <div class="form-row">
+                <div class="form-group form-half">
+                    <label for="full_name" class="visually-hidden">Full name</label>
+                    <input type="text" id="full_name" name="full_name" placeholder="Full name" required>
+                </div>
+                <div class="form-group form-half">
+                    <label for="email_address" class="visually-hidden">Email address</label>
+                    <input type="email" id="email_address" name="email_address" placeholder="Email address" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group form-half">
+                    <label for="phone_number" class="visually-hidden">Phone: 123-456-7890</label>
+                    <input type="tel" id="phone_number" name="phone_number" placeholder="Phone: 123-456-7890" required>
+                </div>
+                <div class="form-group form-half date-group">
+                    <label for="appointment_date" class="visually-hidden">dd-mm-yyyy</label>
+                    <input type="date" id="appointment_date" name="appointment_date" placeholder="dd-mm-yyyy" required>
+                    <span class="calendar-icon">📅</span>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="additional_message" class="visually-hidden">Additional Message</label>
+                <textarea id="additional_message" name="additional_message" placeholder="Additional Message" rows="4"></textarea>
+            </div>
+
+            <div class="form-group submit-group">
+                <button type="button" class="booking-submit-btn" onclick="showBookingMessage()">BOOK NOW</button>
+            </div>
+            
+        </form>
+    </div>
+    <footer class="site-footer-section">
+    <div class="footer-content-container">
+
+        <div class="footer-column footer-hours">
+            <h4 class="footer-heading">Opening Hours</h4>
+            <div class="hour-block">
+                <span class="day-range">Sunday:</span>
+                <span class="time-range closed">Closed</span>
+            </div>
+            <div class="hour-block">
+                <span class="day-range">Monday, Tuesday - Friday</span>
+                <span class="time-range">8:00 AM - 3:30 PM</span>
+            </div>
+            <div class="hour-block">
+                <span class="day-range">Saturday</span>
+                <span class="time-range">10:30 AM - 5:30 PM</span>
+            </div>
+        </div>
+
+        <div class="footer-column footer-clinic-info">
+            <h4 class="footer-heading">Our Clinic</h4>
+            <p class="clinic-contact-item">hello@company.co</p>
+            <p class="clinic-contact-item">123 Digital Art Street, San Diego, CA 92123</p>
+        </div>
+
+        <div class="footer-column footer-socials-copy">
+            <h4 class="footer-heading">Socials</h4>
+            <div class="social-links-container">
+                <a href="#" class="social-icon-link"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-icon-link"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-icon-link"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-icon-link"><i class="fab fa-youtube"></i></a>
+            </div>
+
+            <div class="copyright-details">
+                <p class="copyright-text">Copyright &copy; Medic Care 2021</p>
+                <p class="design-credit">Design: TemplateMo</p>
+            </div>
+        </div>
+
+    </div>
+</footer>
+<script src="JS/booking.js"></script>
+</body>
+</html>

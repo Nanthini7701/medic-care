@@ -1,0 +1,420 @@
+/* --- Global Reset & Page Styling --- */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7; /* Light background to match the image */
+   
+    margin: 0;
+    padding: 20px;
+}
+/* General Body and Reset */
+
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* --- Header Section --- */
+.main-header {
+    background-color: #ffffff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    padding: 15px 30px;
+}
+
+.navbar-nav {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 30%;
+}
+
+.brand-logo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.logo-link {
+    display: block; /* Make the whole logo clickable */
+}
+
+.logo-title {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #333;
+    margin: 0;
+}
+
+.logo-subtitle {
+    font-size: 0.8em;
+    color: #00bcd4; /* Accent color */
+    margin-top: -5px;
+    letter-spacing: 0.5px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 40px; /* Space between nav items */
+}
+
+.nav-item {
+    font-size: 1.1em;
+    color: #555;
+    padding: 5px 0;
+    position: relative;
+    transition: color 0.3s;
+}
+
+.nav-item:hover,
+.nav-item.active {
+    color: #00bcd4; /* Active/hover color */
+}
+
+/* Underline effect for active/hover */
+.nav-item::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: #00bcd4;
+    transition: width 0.3s ease-out;
+}
+
+.nav-item:hover::after,
+.nav-item.active::after {
+    width: 100%;
+}
+/* --- Footer Base Styles --- */
+.site-footer-section {
+    background-color: #2e353f; /* Dark background color based on the design */
+    color: #f7f7f7; /* Light text color */
+    padding: 60px 20px 40px; /* Padding top, sides, and bottom */
+}
+
+.footer-content-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.footer-column {
+    flex: 1; /* Distribute space equally among columns */
+    min-width: 250px; /* Ensure minimum readable width */
+}
+
+.footer-heading {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #00bcd4; /* Accent color for headings */
+    margin-bottom: 25px;
+}
+
+/* --- 1. Opening Hours Styling --- */
+.hour-block {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 1em;
+}
+
+.day-range {
+    color: #ccc;
+}
+
+.time-range {
+    font-weight: bold;
+}
+
+.closed {
+    color: #ff5722; /* Optional: A distinctive color for "Closed" */
+}
+
+/* --- 2. Clinic Info Styling --- */
+.clinic-contact-item {
+    margin: 0 0 15px 0;
+    line-height: 1.6;
+    color: #ccc;
+}
+
+/* --- 3. Socials and Copyright Styling --- */
+.social-links-container {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.social-icon-link {
+    font-size: 1.2em;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #f7f7f7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.social-icon-link:hover {
+    background-color: #00bcd4;
+    color: #2e353f;
+}
+
+.copyright-details {
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.copyright-text,
+.design-credit {
+    margin: 0 0 5px 0;
+    font-size: 0.9em;
+    color: #999;
+}
+.timeline-main-header {
+    text-align: center;
+    font-size: 2.5em;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 60px;
+}
+
+/* --- Timeline Container & Vertical Line --- */
+.timeline-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    position: relative;
+    padding: 0 10px;
+}
+
+/* The actual vertical line */
+.timeline-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%; /* Center the line */
+    width: 2px;
+    background-color: #ccc;
+    transform: translateX(-50%);
+}
+
+/* --- Timeline Item Structure (Base) --- */
+.timeline-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 50px;
+    position: relative;
+}
+
+/* Ensure each side takes half the space */
+.timeline-item > * {
+    width: 50%;
+    padding: 0 20px; 
+    box-sizing: border-box;
+}
+
+/* --- Date Pin (Icon and Date) --- */
+.timeline-date-pin {
+    display: flex;
+    align-items: center;
+    position: relative;
+    z-index: 10;
+}
+
+/* Icon Circle sits on the center line */
+.icon-circle {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.2em;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #00bcd4; /* Use the primary color for the icon background */
+    
+    position: absolute; 
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+/* Shared Content Card Styles */
+.timeline-content {
+    background-color: #fff;
+    border: 1px solid #eee;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.content-header {
+    color: #fff;
+    padding: 10px 15px;
+    font-size: 1.3em;
+    margin: -20px -20px 20px -20px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    text-align: center;
+    background-color: #2e353f; /* Dark background for header */
+}
+
+.content-text {
+    color: #666;
+    line-height: 1.5;
+    font-size: 0.95em;
+}
+
+/* ======================================= */
+/* --- DESKTOP ALTERNATING POSITIONS --- */
+/* ======================================= */
+
+/* --- Item-Left: Content (Left) | Date (Right) --- */
+.item-left {
+    flex-direction: row; /* Default order (Content then Date in HTML) */
+}
+
+.item-left .timeline-content {
+    text-align: right; /* Text aligns away from the center line */
+    margin-right: -10px; /* Overlap content card toward the center line */
+}
+
+.item-left .timeline-date-pin {
+    justify-content: flex-start; /* Push date text to the left */
+}
+
+.item-left .icon-circle {
+    right: 470px; /* Position icon exactly on the center line */
+}
+
+.item-left .date-text {
+    padding-right: 40px; /* Space for the icon */
+}
+
+
+/* --- Item-Right: Date (Left) | Content (Right) --- */
+.item-right {
+    flex-direction: row-reverse; /* Reverse order (Date then Content in HTML) */
+}
+
+.item-right .timeline-content {
+    text-align: left; /* Text aligns away from the center line */
+    margin-left: 510px; /* Overlap content card toward the center line */
+}
+
+.item-right .timeline-date-pin {
+    justify-content: flex-start; /* Push date text to the right */
+}
+
+.item-right .icon-circle {
+    right: 470px; /* Position icon exactly on the center line */
+}
+
+.item-right .date-text {
+    padding-right: 50px; /* Space for the icon */
+}
+
+
+/* ======================================= */
+/* --- RESPONSIVENESS (Mobile View) --- */
+/* ======================================= */
+
+@media (max-width: 768px) {
+    
+    /* Move the vertical line to the far left */
+    .timeline-container::before {
+        left: 20px;
+        transform: none;
+    }
+.footer-content-container {
+        /* Stack columns on smaller screens */
+        flex-direction: column;
+        gap: 50px;
+    }
+    
+    .footer-column {
+        min-width: 100%; /* Columns take full width when stacked */
+    }
+    /* Force all items to stack vertically on the right of the line */
+    .timeline-item {
+        flex-direction: column; 
+        align-items: flex-start;
+        padding-left: 40px; /* Make space for the icon circle on the far left line */
+    }
+    
+    /* Content and Date Pin blocks take full width of the padded area */
+    .timeline-item > * {
+        width: 100%;
+        padding: 0;
+    }
+
+    /* Adjust the date pin container and icon positioning for stacking */
+    .timeline-date-pin {
+        margin-bottom: 10px;
+        justify-content: flex-start !important;
+        position: static; /* Reset to static flow */
+    }
+
+    /* Position the icon absolutely relative to the main timeline container */
+    .icon-circle {
+        position: absolute;
+        left: 20px; /* Align with the main vertical line */
+        transform: translateY(-50%);
+        top: 25px; /* Adjust to sit at the top of the event block */
+        margin-left: -25px; /* Push the icon half its width back onto the line */
+    }
+    
+    /* Date text appears beside the icon */
+    .date-text {
+        padding-left: 40px; /* Push date text past where the icon sits */
+        font-size: 0.9em;
+    }
+    
+    /* Position the content card right of the line */
+    .timeline-content {
+        text-align: left !important;
+        margin: 0 !important; /* Remove desktop margins */
+    }
+    
+    .item-left .icon-circle,
+    .item-right .icon-circle {
+        /* Unify icon position for mobile */
+        left: 20px; 
+        right: auto;
+    }
+    .site-footer-section {
+        padding: 40px 15px;
+    }
+    
+    .footer-heading {
+        font-size: 1.3em;
+        margin-bottom: 20px;
+    }
+
+    .hour-block {
+        font-size: 0.95em;
+    }
+    
+    .social-links-container {
+        justify-content: center; /* Center socials on small screens */
+    }
+    
+    .copyright-details {
+        text-align: center;
+    }
+}

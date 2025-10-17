@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Testimonials</title>
+    <link rel="stylesheet" href="CSS/our.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="navbar-nav">
+           
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-item active">Home</a></li>
+                <li><a href="About.html" class="nav-item">About</a></li>
+                <li><a href="Time.html" class="nav-item">Timeline</a></li>
+                <li> <div class="brand-logo">
+                <a href="index.html" class="logo-link">
+                    <h2 class="logo-title">Medic Care</h2>
+                    <span class="logo-subtitle">Health Specialist</span>
+                </a>
+            </div></li>
+                <li><a href="Test.html" class="nav-item">Testimonials</a></li>
+                <li><a href="Booking.html" class="nav-item">Booking</a></li>
+                <li><a href="Contact.html" class="nav-item">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+<section class="testimonial-section">
+    <h2 class="section-title">Our Patients</h2>
+
+    <div class="carousel-wrapper">
+        <button class="nav-arrow prev-arrow" onclick="changeSlide(-1)">&#8592;</button>
+        <button class="nav-arrow next-arrow" onclick="changeSlide(1)">&#8594;</button>
+
+        <div class="card-track">
+            
+            <div class="review-card current-slide" data-index="0">
+                <div class="review-content">
+                    <div class="star-rating">
+                        <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span class="empty-star">&#9733;</span>
+                    </div>
+                    <h3 class="review-headline">Best Advices</h3>
+                    <p class="review-text">Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Maecenas faucibus mollis interdum. Donec ullamcorper nulla non metus auctor fringilla.</p>
+                </div>
+                <div class="reviewer-info">
+                    <img src="images/pro1.jpeg" alt="Rosey" class="reviewer-avatar">
+                    <div class="reviewer-details">
+                        <span class="reviewer-name">Rosey</span>
+                        <span class="reviewer-status">Almost Recovered</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card" data-index="1">
+                <div class="review-content">
+                    <div class="star-rating">
+                        <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span class="empty-star">&#9733;</span><span class="empty-star">&#9733;</span>
+                    </div>
+                    <h3 class="review-headline">Best Health Care</h3>
+                    <p class="review-text">Phasellus ligula ante metus ac nibh. Orci magna dis parturient montes ridiculus mus. Donec sit amet cursus. Curabitur vel metus sit amet purus.</p>
+                </div>
+                <div class="reviewer-info">
+                    <img src="images/pro2.jpeg" alt="Marie" class="reviewer-avatar">
+                    <div class="reviewer-details">
+                        <span class="reviewer-name">Marie Hall</span>
+                        <span class="reviewer-status">Patient Since 2022</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card" data-index="2">
+                <div class="review-content">
+                    <div class="star-rating">
+                        <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span class="empty-star">&#9733;</span>
+                    </div>
+                    <h3 class="review-headline">Doctor cares everyone!</h3>
+                    <p class="review-text">Donec in elementum orci, nec posuere ligula. Quisque vulputate diam et ullamcorper ullamcorper. Pellentesque vestibulum neque at leo fermentum mattis.</p>
+                </div>
+                <div class="reviewer-info">
+                    <img src="images/pro3.jpeg" alt="Ben Walker" class="reviewer-avatar">
+                    <div class="reviewer-details">
+                        <span class="reviewer-name">Ben Walker</span>
+                        <span class="reviewer-status">Recovered</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<footer class="site-footer-section">
+    <div class="footer-content-container">
+
+        <div class="footer-column footer-hours">
+            <h4 class="footer-heading">Opening Hours</h4>
+            <div class="hour-block">
+                <span class="day-range">Sunday:</span>
+                <span class="time-range closed">Closed</span>
+            </div>
+            <div class="hour-block">
+                <span class="day-range">Monday, Tuesday - Friday</span>
+                <span class="time-range">8:00 AM - 3:30 PM</span>
+            </div>
+            <div class="hour-block">
+                <span class="day-range">Saturday</span>
+                <span class="time-range">10:30 AM - 5:30 PM</span>
+            </div>
+        </div>
+
+        <div class="footer-column footer-clinic-info">
+            <h4 class="footer-heading">Our Clinic</h4>
+            <p class="clinic-contact-item">hello@company.co</p>
+            <p class="clinic-contact-item">123 Digital Art Street, San Diego, CA 92123</p>
+        </div>
+
+        <div class="footer-column footer-socials-copy">
+            <h4 class="footer-heading">Socials</h4>
+            <div class="social-links-container">
+                <a href="#" class="social-icon-link"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-icon-link"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-icon-link"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-icon-link"><i class="fab fa-youtube"></i></a>
+            </div>
+
+            <div class="copyright-details">
+                <p class="copyright-text">Copyright &copy; Medic Care 2021</p>
+                <p class="design-credit">Design: TemplateMo</p>
+            </div>
+        </div>
+
+    </div>
+</footer>
+<script src="js/testimonial.js"></script>
+</body>
+</html>

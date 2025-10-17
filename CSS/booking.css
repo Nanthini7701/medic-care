@@ -1,0 +1,431 @@
+/* --- Global Reset & Page Styling --- */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7; /* Light background to match the image */
+   
+    margin: 0;
+    padding: 20px;
+}
+/* General Body and Reset */
+/* --- Footer Base Styles --- */
+.site-footer-section {
+    background-color: #2e353f; /* Dark background color based on the design */
+    color: #f7f7f7; /* Light text color */
+    padding: 60px 20px 40px; /* Padding top, sides, and bottom */
+}
+
+.footer-content-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.footer-column {
+    flex: 1; /* Distribute space equally among columns */
+    min-width: 250px; /* Ensure minimum readable width */
+}
+
+.footer-heading {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #00bcd4; /* Accent color for headings */
+    margin-bottom: 25px;
+}
+
+/* --- 1. Opening Hours Styling --- */
+.hour-block {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 1em;
+}
+
+.day-range {
+    color: #ccc;
+}
+
+.time-range {
+    font-weight: bold;
+}
+
+.closed {
+    color: #ff5722; /* Optional: A distinctive color for "Closed" */
+}
+
+/* --- 2. Clinic Info Styling --- */
+.clinic-contact-item {
+    margin: 0 0 15px 0;
+    line-height: 1.6;
+    color: #ccc;
+}
+
+/* --- 3. Socials and Copyright Styling --- */
+.social-links-container {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.social-icon-link {
+    font-size: 1.2em;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #f7f7f7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.social-icon-link:hover {
+    background-color: #00bcd4;
+    color: #2e353f;
+}
+
+.copyright-details {
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.copyright-text,
+.design-credit {
+    margin: 0 0 5px 0;
+    font-size: 0.9em;
+    color: #999;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* --- Header Section --- */
+.main-header {
+    background-color: #ffffff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    padding: 15px 30px;
+}
+
+.navbar-nav {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 30%;
+}
+
+.brand-logo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.logo-link {
+    display: block; /* Make the whole logo clickable */
+}
+
+.logo-title {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #333;
+    margin: 0;
+}
+
+.logo-subtitle {
+    font-size: 0.8em;
+    color: #00bcd4; /* Accent color */
+    margin-top: -5px;
+    letter-spacing: 0.5px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 40px; /* Space between nav items */
+}
+
+.nav-item {
+    font-size: 1.1em;
+    color: #555;
+    padding: 5px 0;
+    position: relative;
+    transition: color 0.3s;
+}
+
+.nav-item:hover,
+.nav-item.active {
+    color: #00bcd4; /* Active/hover color */
+}
+
+/* Underline effect for active/hover */
+.nav-item::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: #00bcd4;
+    transition: width 0.3s ease-out;
+}
+
+.nav-item:hover::after,
+.nav-item.active::after {
+    width: 100%;
+}
+.appointment-container {
+    background-color: #ffffff;
+    padding: 40px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    border-radius: 8px;
+    max-width: 800px; 
+    margin: 30px;
+    width: 100%; 
+    margin-left: 200px;
+    min-height: 100vh;
+}
+
+.appointment-header {
+    text-align: center;
+    font-size: 2.2em;
+    margin-bottom: 40px;
+    color: #333;
+   
+     display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* --- Form Layout (Flexbox for Responsiveness) --- */
+.form-row {
+    display: flex;
+    gap: 30px; /* Space between columns */
+    margin-bottom: 25px;
+}
+
+.form-group {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Make two columns fill half the width each */
+.form-half {
+    flex-basis: 50%;
+}
+
+/* Hide labels but keep them for screen readers (Accessibility) */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
+
+/* --- Input & Textarea Styling --- */
+input:not([type="button"]), textarea {
+    width: 100%;
+    padding: 15px 0; /* Padding makes the field taller */
+    border: none;
+    border-bottom: 1px solid #ccc; /* Underline style */
+    font-size: 1em;
+    color: #555;
+    outline: none; 
+}
+
+input::placeholder, textarea::placeholder {
+    color: #999;
+    font-size: 1em;
+}
+
+input[type="date"] {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+}
+
+.date-group {
+    position: relative;
+}
+
+.calendar-icon {
+    position: absolute;
+    right: 0;
+    top: 50%; 
+    transform: translateY(-50%);
+    pointer-events: none; 
+    color: #999;
+    font-size: 1.2em;
+}
+
+textarea {
+    resize: vertical;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    margin-top: 10px; 
+    min-height: 50px;
+}
+
+/* --- Submit Button Styling --- */
+.submit-group {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px; 
+}
+
+.booking-submit-btn {
+    background-color: #333; /* Dark background for the button */
+    color: white;
+    padding: 15px 50px;
+    border: none;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: background-color 0.3s;
+}
+
+.booking-submit-btn:hover {
+    background-color: #555;
+}
+
+
+/* --- Responsiveness --- */
+@media (max-width: 992px) {
+    .navbar-nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .logo-title {
+        font-size: 1.6em;
+    }
+    .hero-section {
+        justify-content: center; /* Center content horizontally */
+        padding-right: 0;
+    }
+    .hero-content-carousel {
+        max-width: 80%; /* Allow content to take more width */
+        padding: 25px 30px;
+    }
+    .hero-heading {
+        font-size: 2.5em;
+    }
+    .hero-description {
+        font-size: 1em;
+    }
+    .footer-content-container {
+        /* Stack columns on smaller screens */
+        flex-direction: column;
+        gap: 50px;
+    }
+    
+    .footer-column {
+        min-width: 100%; /* Columns take full width when stacked */
+    }
+}
+
+@media (max-width: 600px) {
+    .main-header {
+        padding: 10px 15px;
+    }
+    .site-footer-section {
+        padding: 40px 15px;
+    }
+    
+    .footer-heading {
+        font-size: 1.3em;
+        margin-bottom: 20px;
+    }
+
+    .hour-block {
+        font-size: 0.95em;
+    }
+    
+    .social-links-container {
+        justify-content: center; /* Center socials on small screens */
+    }
+    
+    .copyright-details {
+        text-align: center;
+    }
+    .logo-title {
+        font-size: 1.4em;
+    }
+    .logo-subtitle {
+        font-size: 0.7em;
+    }
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+    .nav-item {
+        font-size: 1em;
+    }
+    .hero-section {
+        height: calc(100vh - 120px); /* Adjust hero height for smaller header */
+    }
+    .hero-content-carousel {
+        max-width: 90%;
+        padding: 20px 25px;
+    }
+    .hero-heading {
+        font-size: 2em;
+    }
+    .hero-description {
+        font-size: 0.9em;
+    }
+
+    .appointment-container {
+        padding: 20px;
+    }
+
+    .appointment-header {
+        font-size: 1.8em;
+        margin-bottom: 25px;
+    }
+
+    /* Stack form fields vertically on small screens */
+    .form-row {
+        flex-direction: column;
+        gap: 0; 
+        margin-bottom: 0;
+    }
+    
+    .form-group {
+        margin-bottom: 25px;
+    }
+    
+    input:not([type="button"]), textarea {
+        padding-bottom: 10px;
+    }
+    
+    .calendar-icon {
+        top: 35%; 
+    }
+
+    .booking-submit-btn {
+        width: 100%; /* Make button full width on mobile */
+    }
+}
